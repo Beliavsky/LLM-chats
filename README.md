@@ -223,3 +223,4 @@ also [ChatGPT Deep Research 2025-10-14](https://chatgpt.com/share/68ee8f4e-ac44-
 [Approximating the logistic and hyperbolic secant distributions with the symmetric hyperbolic distribution (ChatGPT 2026-09-29 extra high)](https://chatgpt.com/share/6abbdb9d-a8cc-83ea-91e4-349424a11ecd)<br><br>
 [q to Fortran transpiler from j to Fortran transpiler (ChatGPT 2026-10-27 extra high)](https://chatgpt.com/share/6ae0fd96-ed90-83ea-bc99-4afe317b3bb7)<br><br>
 [App for ofort and rfortran (ChatGPT 2026-11-03 extra high)](https://chatgpt.com/share/6aea59e1-fc28-83e9-91a7-28cb61e746d4)<br><br>
+[Programs in Fortran 90 other subsets (ChatGPT 2026-11-29 extra high)](https://chatgpt.com/share/6b0c6d94-09f4-83ea-89a2-5378e2aea95a)<br><br>
